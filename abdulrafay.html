@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI in Digital Marketing | Future of Marketing</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #26304a;
+    background: #f8f9ff;
+    line-height: 1.7;
+}
+
+header {
+    background: #111a3b;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #72e3ff;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #72e3ff;
+}
+
+.hero {
+    min-height: 580px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(120deg, #101a42, #253d83);
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.25;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #72e3ff;
+}
+
+.hero p {
+    color: #d5e0ff;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #72e3ff;
+    color: #101a42;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.hero img {
+    width: 43%;
+    max-width: 480px;
+    border-radius: 20px;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    color: #172653;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+    color: #69738c;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.about img {
+    width: 45%;
+    border-radius: 18px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    color: #172653;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(20,40,90,.07);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(20,40,90,.12);
+}
+
+.card .icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #233d82;
+    margin-bottom: 12px;
+}
+
+.applications {
+    background: #edf2ff;
+}
+
+.stats {
+    background: linear-gradient(120deg, #15224e, #304c9b);
+    color: white;
+    text-align: center;
+}
+
+.stats h2 {
+    color: white;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.stat h3 {
+    color: #72e3ff;
+    font-size: 35px;
+}
+
+.future {
+    text-align: center;
+}
+
+.future-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+footer {
+    background: #111a3b;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer p {
+    color: #c4cce0;
+    font-size: 14px;
+}
+
+@media(max-width: 850px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero img {
+        width: 85%;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .cards, .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="logo">AI Marketing.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#applications">Applications</a>
+        <a href="#future">Future</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <h1>The Importance of <span>AI in Digital Marketing</span></h1>
+
+        <p>
+            Discover how Artificial Intelligence is transforming
+            digital marketing through smarter decisions, personalized
+            experiences, automation, and data-driven strategies.
+        </p>
+
+        <a href="#about" class="btn">Explore More</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900"
+         alt="Artificial Intelligence technology">
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+
+    <div class="about">
+
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900"
+             alt="Digital technology and global connectivity">
+
+        <div class="about-text">
+            <h2>What is AI in Digital Marketing?</h2>
+
+            <p>
+                Artificial Intelligence (AI) refers to technology that
+                enables machines to analyze information, learn from
+                data, and perform tasks that traditionally require
+                human intelligence.
+            </p>
+
+            <br>
+
+            <p>
+                In digital marketing, AI helps businesses understand
+                customer behavior, predict market trends, create
+                personalized campaigns, optimize advertisements,
+                and improve customer experiences.
+            </p>
+
+            <br>
+
+            <p>
+                It allows marketers to save time, improve efficiency,
+                and make more informed marketing decisions.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- BENEFITS SECTION -->
+<section id="benefits">
+
+    <h2 class="section-title">Why is AI Important in Digital Marketing?</h2>
+
+    <p class="section-subtitle">
+        AI provides powerful tools that help businesses improve
+        their marketing performance and connect with customers.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">🎯</div>
+            <h3>Personalized Marketing</h3>
+            <p>
+                AI analyzes customer preferences and behavior to
+                deliver personalized advertisements, products,
+                and recommendations.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>Marketing Automation</h3>
+            <p>
+                Automates repetitive tasks such as email campaigns,
+                social media scheduling, and customer follow-ups.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📊</div>
+            <h3>Data Analysis</h3>
+            <p>
+                AI processes large amounts of data and identifies
+                useful patterns to support smarter decisions.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💬</div>
+            <h3>Chatbots</h3>
+            <p>
+                AI-powered chatbots answer customer questions,
+                provide assistance, and improve customer support.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔍</div>
+            <h3>SEO Optimization</h3>
+            <p>
+                AI helps marketers research keywords, analyze
+                content, and identify opportunities to improve
+                search engine visibility.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📈</div>
+            <h3>Predictive Marketing</h3>
+            <p>
+                AI uses historical data to identify potential
+                trends and forecast customer behavior.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- APPLICATIONS SECTION -->
+<section class="applications" id="applications">
+
+    <h2 class="section-title">Applications of AI in Digital Marketing</h2>
+
+    <p class="section-subtitle">
+        Artificial Intelligence is being used across different
+        digital marketing channels.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Social Media Marketing</h3>
+            <p>
+                AI helps identify audience interests, analyze
+                engagement, suggest content ideas, and optimize
+                social media campaigns.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Email Marketing</h3>
+            <p>
+                AI can personalize email content, recommend
+                products, and help determine effective campaign
+                timing.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Content Creation</h3>
+            <p>
+                AI writing tools assist marketers with blog
+                outlines, product descriptions, captions,
+                and advertising copy.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Online Advertising</h3>
+            <p>
+                AI helps optimize ad targeting, analyze campaign
+                performance, and allocate advertising budgets.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Customer Experience</h3>
+            <p>
+                AI-powered recommendation systems and virtual
+                assistants make online experiences more relevant
+                and convenient.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Market Research</h3>
+            <p>
+                AI analyzes customer feedback, competitors,
+                and market trends to discover business opportunities.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- STATS SECTION -->
+<section class="stats">
+
+    <h2 class="section-title">
+        The Power of AI in Modern Marketing
+    </h2>
+
+    <p>
+        AI is changing how businesses plan, execute,
+        and measure their marketing strategies.
+    </p>
+
+    <div class="stats-grid">
+
+        <div class="stat">
+            <h3>24/7</h3>
+            <p>Automated Customer Support</p>
+        </div>
+
+        <div class="stat">
+            <h3>Smart</h3>
+            <p>Data-Driven Decisions</p>
+        </div>
+
+        <div class="stat">
+            <h3>Personal</h3>
+            <p>Customized Customer Experiences</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FUTURE SECTION -->
+<section class="future" id="future">
+
+    <div class="future-content">
+
+        <h2 class="section-title">
+            The Future of AI in Digital Marketing
+        </h2>
+
+        <p>
+            The future of digital marketing will be increasingly
+            influenced by Artificial Intelligence. As AI technology
+            develops, businesses will have more opportunities to
+            understand their audiences, create engaging content,
+            automate marketing operations, and deliver better
+            customer experiences.
+        </p>
+
+        <br>
+
+        <p>
+            However, successful marketing will still require
+            human creativity, strategic thinking, ethical
+            decision-making, and responsible use of customer data.
+        </p>
+
+        <br>
+
+        <a href="#home" class="btn">Back to Top ↑</a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>AI in Digital Marketing</h3>
+
+    <p>
+        Exploring the future of marketing through Artificial Intelligence.
+    </p>
+
+    <p style="margin-top:15px;">
+        © 2026 AI Marketing. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
